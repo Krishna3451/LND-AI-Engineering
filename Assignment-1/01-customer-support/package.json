@@ -1,0 +1,22 @@
+{
+  "name": "support-reply-drafter",
+  "version": "0.1.0",
+  "description": "Drafts policy-grounded customer support replies with Gemini (@google/genai) behind an Express API",
+  "private": true,
+  "type": "module",
+  "main": "src/main.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/main.js",
+    "ping": "node tools/ping-gemini.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^3.7.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}

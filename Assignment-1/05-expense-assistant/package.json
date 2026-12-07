@@ -1,0 +1,23 @@
+{
+  "name": "expense-assistant",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Expense Q&A agent: LangChain createAgent + Gemini with deterministic JavaScript tools, served over Express",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.5.2",
+    "@langchain/google": "^0.2.18",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "langchain": "^1.6.10",
+    "zod": "^4.6.7"
+  }
+}
